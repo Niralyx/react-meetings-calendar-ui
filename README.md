@@ -1,81 +1,141 @@
-# React Meetings & Calendar UI
+<div align="center">
 
-A crisp, full-featured SaaS **Meetings & Calendar Scheduling UI** built with **React 19**, **TypeScript**, **Vite**, and **Tailwind CSS v4**. Designed for customer-facing teams, CRMs, and productivity suites that need Day/Week/Month calendar views, conflict-aware scheduling, and rich meeting drawers.
+# 📅 React Meetings & Calendar UI
 
-![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-7.x-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-8.x-646CFF?style=flat-square&logo=vite&logoColor=white)
-![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+**Clean SaaS Meetings & Calendar Scheduling UI built with React 19, TypeScript, Vite, and Tailwind CSS v4.**
+
+<p>
+  <img src="https://img.shields.io/badge/React-19-087EA4?style=for-the-badge&logo=react&logoColor=white" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-7.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
+  <img src="https://img.shields.io/badge/Vite-8.x-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite 8" />
+  <img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge" alt="MIT License" />
+</p>
+
+<p>
+  <a href="#-ui-showcase">Screenshots</a> •
+  <a href="#-key-features">Features</a> •
+  <a href="#-quick-start">Quick Start</a> •
+  <a href="#-keyboard-shortcuts">Shortcuts</a> •
+  <a href="#-workspace-ui-collection">UI Collection</a>
+</p>
+
+<br />
+
+<img src="./docs/screenshots/meetings-week.png" alt="React Meetings UI — Weekly Calendar, Mini Calendar & Up Next" width="100%" />
+
+</div>
 
 ---
 
-## Features
+## ✨ UI Showcase
 
-- **Day, Week & Month Calendar Views:** Switch effortlessly between a focused single-day timeline, a 7-day hourly grid with overlap lane layout and live time indicator, and a compact dot-row month view.
-- **Compact Mini Calendar & Active Week Strip:** Right-side overview calendar highlighting the active week band, selected day, Today badge, and color-coded event indicator dots.
-- **Up Next Chronological Feed:** Real-time list of upcoming meetings with customer emblems and quick access to meeting details (plus responsive slide-over drawer on mobile/tablet).
-- **4-Step Split Schedule Wizard:** Interactive `+ New meeting` (or click-any-slot) flow with live visual previews:
-  1. **Details:** Title presets and custom customer selector with invitation card preview.
-  2. **Attendees:** Customer contacts and team member chips with circular orbit preview.
-  3. **Date & Time:** Mini calendar, duration picker (`15m`–`60m`), automatic greying-out of busy slots, and single-day timeline preview.
-  4. **Video & Agenda:** `Google Meet`, `Zoom`, and `Microsoft Teams` room setup, color label, and agenda.
-- **Right-Side Meeting Detail Drawer:** Copy join links, launch rooms, inline reschedule with automatic **overlap conflict detection**, manage attendees, add/delete meeting notes, edit agenda, and cancel meetings with two-step confirmation.
-- **Filters, Shortcuts & Persistence:** Filter by color track or video provider, search meetings (`⌘ F`), navigate with keyboard shortcuts (`T` Today, `D` Day, `W` Week, `M` Month, `N` New meeting), and persist edits in `localStorage`.
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <strong>🗓️ Clean Dot-Row Month Calendar View</strong>
+      <br /><br />
+      <img src="./docs/screenshots/meetings-month.png" alt="Month Calendar View" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <strong>📋 Slide-Over Meeting Detail Drawer</strong>
+      <br /><br />
+      <img src="./docs/screenshots/meetings-drawer.png" alt="Meeting Detail Drawer" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <strong>✨ 4-Step Split Schedule Meeting Wizard</strong>
+      <br /><br />
+      <img src="./docs/screenshots/meetings-wizard.png" alt="4-Step Schedule Meeting Wizard" width="88%" />
+    </td>
+  </tr>
+</table>
 
-## Tech Stack
+---
 
-- **Framework:** React 19 + React Router DOM 7
-- **Language:** TypeScript (strict mode)
-- **Styling:** Tailwind CSS v4 (`@tailwindcss/vite`)
-- **Icons:** Lucide React
-- **Tooling:** Vite 8 + Oxlint
+## 🚀 Key Features
 
-## Getting Started
+| Area | What's Included |
+| :--- | :--- |
+| **Day, Week & Month Views** | Switch cleanly between a focused **Day** timeline, a 7-day **Week** hourly grid with overlap lane layout and current-time line, and a compact dot-row **Month** grid. |
+| **Mini Calendar & Active Week Strip** | Compact overview calendar highlighting the currently viewed week band, active day tile, Today indicator, and color-coded meeting dots. |
+| **Up Next Chronological Feed** | Live upcoming meetings list with customer emblems and quick-open detail drawers (plus slide-over overview drawer on mobile/tablet). |
+| **4-Step Split Schedule Wizard** | Create meetings via `+ New meeting` or by clicking any open calendar slot: Title & Customer → Attendees → Date/Time with busy slot detection → Video Provider & Agenda. |
+| **Meeting Detail Drawer** | Copy video room links (`Google Meet`, `Zoom`, `Microsoft Teams`), inline reschedule with **overlap conflict detection**, manage attendees, add/delete notes, edit agenda, and cancel with confirmation. |
+| **Filters & Persistence** | Filter by category color or video platform, search meetings (`⌘ F`), and persist all changes automatically in `localStorage`. |
 
-> Requires **Node.js 20.19+** (or 22.12+).
+---
+
+## ⌨️ Keyboard Shortcuts
+
+| Shortcut | Action |
+| :--- | :--- |
+| `T` | Jump to **Today** (`Oct 27`) |
+| `D` / `W` / `M` | Switch between **Day**, **Week**, and **Month** views |
+| `N` | Open the **New meeting** wizard |
+| `⌘ F` / `Ctrl + F` | Focus meeting search bar |
+| `⌘ K` / `Ctrl + K` | Focus sidebar navigation search |
+
+---
+
+## 🛠️ Quick Start
+
+> **Prerequisites:** Node.js `20.19+` (or `22.12+`) and npm `10+`.
 
 ```bash
+# Clone the repository
 git clone https://github.com/Niralyx/react-meetings-calendar-ui.git
 cd react-meetings-calendar-ui
+
+# Install dependencies
 npm install
+
+# Start development server at http://localhost:3000
 npm run dev
 ```
 
-The development server runs at **`http://localhost:3000`** and opens directly on `/meetings`.
+| Script | Purpose |
+| :--- | :--- |
+| `npm run dev` | Start Vite dev server on port `3000` (opens `/meetings`) |
+| `npm run build` | Type-check (`tsc -b`) and create production bundle |
+| `npm run lint` | Run `oxlint` static analysis |
+| `npm run preview` | Preview production build on port `3000` |
 
-### Scripts
+---
 
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Start Vite dev server on port `3000` |
-| `npm run build` | Type-check (`tsc -b`) and build for production |
-| `npm run lint` | Run `oxlint` checks |
-| `npm run preview` | Preview the production build on port `3000` |
-
-## Project Structure
+## 📁 Project Structure
 
 ```text
 src/
 ├── components/
-│   ├── common/          # Reusable Avatar, Badge, Button, EmptyState, Input, Modal, SearchInput
+│   ├── common/          # Avatar, Badge, Button, EmptyState, Input, Modal, SearchInput
 │   └── layout/          # AppLayout, Sidebar, MobileNavigation, Navbar, QuickChatModal
-├── contexts/            # UI state provider
-├── data/                # Seed meetings and navigation config JSON
+├── contexts/            # UI state context
+├── data/                # Seed meetings & workspace navigation JSON
 ├── hooks/               # useSidebar, useMobileMenu, useUIContext
 ├── pages/
 │   ├── Meetings/        # Day/Week/Month grids, MiniCalendar, UpNextList, 4-step Wizard, Detail Drawer
 │   └── Placeholder/     # Lightweight placeholder view for non-meeting sidebar routes
-├── routes/              # AppRoutes (/ -> /meetings) and route metadata
-└── styles/              # Tailwind v4 @theme design tokens and base rules
+├── routes/              # AppRoutes (/ -> /meetings) & route metadata
+└── styles/              # Tailwind CSS v4 @theme tokens & utility rules
 ```
 
-## Related UI Projects
+---
 
-Part of the **Locally inc. Workspace UI Collection**:
-- [react-app-library-ui](https://github.com/Niralyx/react-app-library-ui) — App Library & Integrations Marketplace UI
-- [react-workspace-chatbot-ui](https://github.com/Niralyx/react-workspace-chatbot-ui) — Workspace Chat Bot & Prompt Composer UI
+## 🎨 Workspace UI Collection
 
-## License
+Explore the other standalone SaaS UIs built with the same clean design system:
 
-MIT © 2026 [Niralyx](https://github.com/Niralyx)
+| Project | Description | Repository |
+| :--- | :--- | :--- |
+| **App Library UI** | Integrations marketplace with card/table views, OAuth wizard & Manage View drawer | [Niralyx/react-app-library-ui](https://github.com/Niralyx/react-app-library-ui) |
+| **Workspace Chatbot UI** | Editorial prompt composer, structured output cards, persistent history & memory manager | [Niralyx/react-workspace-chatbot-ui](https://github.com/Niralyx/react-workspace-chatbot-ui) |
+
+---
+
+<div align="center">
+
+MIT © 2026 [Niralyx](https://github.com/Niralyx) — Built with React 19, TypeScript & Tailwind CSS v4
+
+</div>
