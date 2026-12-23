@@ -1,0 +1,68 @@
+{
+  "workspace": {
+    "name": "Locally inc.",
+    "plan": "Enterprise"
+  },
+  "groups": [
+    {
+      "id": "workspace-top",
+      "items": [
+        { "id": "agents", "label": "Agents", "path": "/agents", "icon": "Sparkles", "shortcut": "⌘ Y" },
+        { "id": "dashboard", "label": "Dashboard", "path": "/dashboard", "icon": "Monitor" },
+        { "id": "inbox", "label": "Inbox", "path": "/inbox", "icon": "Inbox", "badgeCount": 38 },
+        { "id": "messages", "label": "Messages", "path": "/messages", "icon": "MessageSquare", "badgeCount": 16 }
+      ]
+    },
+    {
+      "id": "your-space",
+      "label": "Your Space",
+      "collapsible": true,
+      "defaultExpanded": true,
+      "items": [
+        { "id": "emails", "label": "Emails", "path": "/emails", "icon": "Mail", "badgeCount": 5 },
+        { "id": "meetings", "label": "Meetings", "path": "/meetings", "icon": "Video" },
+        { "id": "tasks", "label": "Tasks", "path": "/tasks", "icon": "CheckSquare", "badgeCount": 15 },
+        { "id": "notes", "label": "Notes", "path": "/notes", "icon": "StickyNote" },
+        { "id": "whiteboards", "label": "Whiteboards", "path": "/whiteboards", "icon": "Presentation" }
+      ]
+    },
+    {
+      "id": "company",
+      "label": "Company",
+      "collapsible": true,
+      "defaultExpanded": true,
+      "items": [
+        { "id": "leads", "label": "Leads", "path": "/leads", "icon": "UserPlus", "badgeCount": 8 },
+        { "id": "customers", "label": "Customers", "path": "/customers", "icon": "Users" },
+        { "id": "quotes", "label": "Quotes", "path": "/quotes", "icon": "FileText" },
+        { "id": "contracts", "label": "Contracts", "path": "/contracts", "icon": "FileCheck2" },
+        { "id": "products", "label": "Products", "path": "/products", "icon": "Package" },
+        { "id": "network", "label": "Network", "path": "/network", "icon": "GitFork" },
+        { "id": "helpdesk", "label": "Helpdesk", "path": "/helpdesk", "icon": "LifeBuoy" },
+        { "id": "documents", "label": "Documents", "path": "/documents", "icon": "FileSpreadsheet" },
+        { "id": "workflows", "label": "Workflows", "path": "/workflows", "icon": "Workflow" }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "Finance",
+      "collapsible": true,
+      "defaultExpanded": true,
+      "items": [
+        { "id": "invoices", "label": "Invoices", "path": "/finance/invoices", "icon": "Receipt", "badgeCount": 17 },
+        { "id": "balances", "label": "Balances", "path": "/finance/balances", "icon": "Wallet" },
+        { "id": "transactions", "label": "Transactions", "path": "/finance/transactions", "icon": "ArrowLeftRight" }
+      ]
+    },
+    {
+      "id": "system",
+      "pinnedBottom": true,
+      "items": [
+        { "id": "app-library", "label": "App Library", "path": "/app-library", "icon": "LayoutGrid" },
+        { "id": "themes", "label": "Themes", "path": "/themes", "icon": "Palette" },
+        { "id": "settings", "label": "Settings", "path": "/settings", "icon": "Settings" },
+        { "id": "more", "label": "More", "path": "/more", "icon": "CircleEllipsis" }
+      ]
+    }
+  ]
+}

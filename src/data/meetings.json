@@ -1,0 +1,507 @@
+[
+  {
+    "id": "mtg-oct15-1",
+    "title": "Health check",
+    "date": "2026-10-15",
+    "startMinutes": 870,
+    "endMinutes": 915,
+    "color": "emerald",
+    "company": "Quantum Innovations",
+    "companyEmblem": "quantum",
+    "videoProvider": "google-meet",
+    "meetingLink": "meet.google.com/qtm-hlth-chk",
+    "attendees": [
+      {
+        "id": "c-quantum-1",
+        "name": "Lily Sinh Katty",
+        "subtitle": "Founder & CEO · Quantum Innovations",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#a7f3d0,#38bdf8_65%,#a78bfa)]"
+      },
+      {
+        "id": "team-jane",
+        "name": "Jane Moore",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fde68a,#f59e0b_65%,#fb7185)]"
+      }
+    ],
+    "agenda": "Review monthly workspace health score and adoption trends."
+  },
+  {
+    "id": "mtg-oct19-1",
+    "title": "Monthly check-in",
+    "date": "2026-10-19",
+    "startMinutes": 630,
+    "endMinutes": 690,
+    "color": "purple",
+    "company": "Dynamo Systems",
+    "companyEmblem": "dynamo",
+    "videoProvider": "zoom",
+    "meetingLink": "zoom.us/j/9401827361",
+    "attendees": [
+      {
+        "id": "c-dynamo-1",
+        "name": "Owen Reed",
+        "subtitle": "Platform Lead · Dynamo Systems",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fde68a,#f59e0b_65%,#ef4444)]"
+      },
+      {
+        "id": "team-jane",
+        "name": "Jane Moore",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fde68a,#f59e0b_65%,#fb7185)]"
+      }
+    ],
+    "agenda": "Monthly operations sync and upcoming feature rollout."
+  },
+  {
+    "id": "mtg-oct21-1",
+    "title": "Kickoff retro",
+    "date": "2026-10-21",
+    "startMinutes": 660,
+    "endMinutes": 720,
+    "color": "emerald",
+    "company": "Pinnacle Software",
+    "companyEmblem": "pinnacle",
+    "videoProvider": "google-meet",
+    "meetingLink": "meet.google.com/pin-koff-ret",
+    "attendees": [
+      {
+        "id": "c-pinnacle-1",
+        "name": "Noah Brooks",
+        "subtitle": "Head of Procurement · Pinnacle Software",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#a7f3d0,#10b981_65%,#0ea5e9)]"
+      },
+      {
+        "id": "team-veronica",
+        "name": "Veronica Han",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fecdd3,#fb7185_65%,#f59e0b)]"
+      }
+    ],
+    "agenda": "Walk through onboarding milestones and SSO verification."
+  },
+  {
+    "id": "mtg-oct22-1",
+    "title": "Discovery call",
+    "date": "2026-10-22",
+    "startMinutes": 900,
+    "endMinutes": 960,
+    "color": "blue",
+    "company": "Horizon Media",
+    "companyEmblem": "horizon",
+    "videoProvider": "teams",
+    "meetingLink": "teams.microsoft.com/l/meetup-join/horizon-disc",
+    "attendees": [
+      {
+        "id": "c-horizon-1",
+        "name": "Rachel Diaz",
+        "subtitle": "VP Finance · Horizon Media",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fed7aa,#ea580c_65%,#eab308)]"
+      },
+      {
+        "id": "team-john",
+        "name": "John Harry",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#bae6fd,#60a5fa_65%,#c4b5fd)]"
+      }
+    ],
+    "agenda": "Understand team workflows and reporting requirements."
+  },
+  {
+    "id": "mtg-1",
+    "title": "Implementation sync",
+    "date": "2026-10-26",
+    "startMinutes": 600,
+    "endMinutes": 645,
+    "color": "emerald",
+    "company": "Northwind Labs",
+    "companyEmblem": "northwind",
+    "videoProvider": "google-meet",
+    "meetingLink": "meet.google.com/nwl-impl-syn",
+    "attendees": [
+      {
+        "id": "c-northwind-1",
+        "name": "Priya Nair",
+        "subtitle": "Engineering Manager · Northwind Labs",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#c7d2fe,#4f46e5_65%,#06b6d4)]"
+      },
+      {
+        "id": "team-jane",
+        "name": "Jane Moore",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fde68a,#f59e0b_65%,#fb7185)]"
+      }
+    ],
+    "agenda": "Track week-1 milestone completion and API key provisioning."
+  },
+  {
+    "id": "mtg-4",
+    "title": "Product demo",
+    "date": "2026-10-26",
+    "startMinutes": 960,
+    "endMinutes": 1005,
+    "color": "emerald",
+    "company": "Vertex Digital",
+    "companyEmblem": "vertex",
+    "videoProvider": "zoom",
+    "meetingLink": "zoom.us/j/8841203941",
+    "attendees": [
+      {
+        "id": "c-vertex-1",
+        "name": "Sophia Martinez",
+        "subtitle": "Growth Lead · Vertex Digital",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fecdd3,#f43f5e_65%,#fb923c)]"
+      },
+      {
+        "id": "team-john",
+        "name": "John Harry",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#bae6fd,#60a5fa_65%,#c4b5fd)]"
+      }
+    ],
+    "agenda": "Live walkthrough of workspace scheduling and customer timelines."
+  },
+  {
+    "id": "mtg-2",
+    "title": "Onboarding kickoff",
+    "date": "2026-10-27",
+    "startMinutes": 570,
+    "endMinutes": 615,
+    "color": "emerald",
+    "company": "Acme Corp",
+    "companyEmblem": "acme",
+    "videoProvider": "google-meet",
+    "meetingLink": "meet.google.com/acm-onbd-kck",
+    "attendees": [
+      {
+        "id": "c-acme-1",
+        "name": "David Park",
+        "subtitle": "Director of IT · Acme Corp",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#bae6fd,#0284c7_65%,#6366f1)]"
+      },
+      {
+        "id": "team-jane",
+        "name": "Jane Moore",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fde68a,#f59e0b_65%,#fb7185)]"
+      }
+    ],
+    "agenda": "Kickoff session covering workspace setup, roles, and training schedule."
+  },
+  {
+    "id": "mtg-3",
+    "title": "Quarterly business review",
+    "date": "2026-10-27",
+    "startMinutes": 840,
+    "endMinutes": 900,
+    "color": "blue",
+    "company": "Quantum Innovations",
+    "companyEmblem": "quantum",
+    "videoProvider": "zoom",
+    "meetingLink": "zoom.us/j/8000807738",
+    "attendees": [
+      {
+        "id": "c-quantum-1",
+        "name": "Lily Sinh Katty",
+        "subtitle": "Founder & CEO · Quantum Innovations",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#a7f3d0,#38bdf8_65%,#a78bfa)]"
+      },
+      {
+        "id": "team-veronica",
+        "name": "Veronica Han",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fecdd3,#fb7185_65%,#f59e0b)]"
+      }
+    ],
+    "agenda": "Usage trends, goals for next quarter and open support tickets.",
+    "notesList": []
+  },
+  {
+    "id": "mtg-5",
+    "title": "Contract extension meeting",
+    "date": "2026-10-28",
+    "startMinutes": 620,
+    "endMinutes": 660,
+    "color": "emerald",
+    "company": "Pinnacle Software",
+    "companyEmblem": "pinnacle",
+    "videoProvider": "google-meet",
+    "meetingLink": "meet.google.com/pin-ctrx-ext",
+    "attendees": [
+      {
+        "id": "c-pinnacle-1",
+        "name": "Noah Brooks",
+        "subtitle": "Head of Procurement · Pinnacle Software",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#a7f3d0,#10b981_65%,#0ea5e9)]"
+      },
+      {
+        "id": "team-jane",
+        "name": "Jane Moore",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fde68a,#f59e0b_65%,#fb7185)]"
+      }
+    ],
+    "agenda": "Finalize 24-month seat expansion terms and SLA addendum."
+  },
+  {
+    "id": "mtg-6",
+    "title": "Support escalation",
+    "date": "2026-10-28",
+    "startMinutes": 900,
+    "endMinutes": 945,
+    "color": "purple",
+    "company": "Dynamo Systems",
+    "companyEmblem": "dynamo",
+    "videoProvider": "zoom",
+    "meetingLink": "zoom.us/j/7720194821",
+    "attendees": [
+      {
+        "id": "c-dynamo-1",
+        "name": "Owen Reed",
+        "subtitle": "Platform Lead · Dynamo Systems",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fde68a,#f59e0b_65%,#ef4444)]"
+      },
+      {
+        "id": "team-john",
+        "name": "John Harry",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#bae6fd,#60a5fa_65%,#c4b5fd)]"
+      }
+    ],
+    "agenda": "Investigate webhook retry latency and share root-cause update."
+  },
+  {
+    "id": "mtg-7",
+    "title": "Renewal check-in",
+    "date": "2026-10-29",
+    "startMinutes": 660,
+    "endMinutes": 705,
+    "color": "purple",
+    "company": "Vistula Software",
+    "companyEmblem": "vistula",
+    "videoProvider": "teams",
+    "meetingLink": "teams.microsoft.com/l/meetup-join/vistula-ren",
+    "attendees": [
+      {
+        "id": "c-vistula-1",
+        "name": "Marek Kowalski",
+        "subtitle": "CISO · Vistula Software",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fbcfe8,#ec4899_65%,#8b5cf6)]"
+      },
+      {
+        "id": "team-jane",
+        "name": "Jane Moore",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fde68a,#f59e0b_65%,#fb7185)]"
+      }
+    ],
+    "agenda": "Confirm procurement sign-off and annual billing preferences."
+  },
+  {
+    "id": "mtg-8",
+    "title": "Pricing discussion",
+    "date": "2026-10-29",
+    "startMinutes": 930,
+    "endMinutes": 975,
+    "color": "blue",
+    "company": "Horizon Media",
+    "companyEmblem": "horizon",
+    "videoProvider": "google-meet",
+    "meetingLink": "meet.google.com/hrz-pric-dsc",
+    "attendees": [
+      {
+        "id": "c-horizon-1",
+        "name": "Rachel Diaz",
+        "subtitle": "VP Finance · Horizon Media",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fed7aa,#ea580c_65%,#eab308)]"
+      },
+      {
+        "id": "team-veronica",
+        "name": "Veronica Han",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fecdd3,#fb7185_65%,#f59e0b)]"
+      }
+    ],
+    "agenda": "Compare Enterprise tier volume discounts for 250 additional seats."
+  },
+  {
+    "id": "mtg-9",
+    "title": "Security review",
+    "date": "2026-10-30",
+    "startMinutes": 780,
+    "endMinutes": 840,
+    "color": "purple",
+    "company": "Vistula Software",
+    "companyEmblem": "vistula",
+    "videoProvider": "zoom",
+    "meetingLink": "zoom.us/j/6621930485",
+    "attendees": [
+      {
+        "id": "c-vistula-1",
+        "name": "Marek Kowalski",
+        "subtitle": "CISO · Vistula Software",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fbcfe8,#ec4899_65%,#8b5cf6)]"
+      },
+      {
+        "id": "team-john",
+        "name": "John Harry",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#bae6fd,#60a5fa_65%,#c4b5fd)]"
+      }
+    ],
+    "agenda": "SOC 2 Type II report walkthrough and InfoSec questionnaire review."
+  },
+  {
+    "id": "mtg-10",
+    "title": "Expansion planning",
+    "date": "2026-10-31",
+    "startMinutes": 600,
+    "endMinutes": 660,
+    "color": "blue",
+    "company": "Quantum Innovations",
+    "companyEmblem": "quantum",
+    "videoProvider": "google-meet",
+    "meetingLink": "meet.google.com/qtm-expn-pln",
+    "attendees": [
+      {
+        "id": "c-quantum-2",
+        "name": "Claire Bennett",
+        "subtitle": "VP of Operations · Quantum Innovations",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#ddd6fe,#8b5cf6_65%,#ec4899)]"
+      },
+      {
+        "id": "team-jane",
+        "name": "Jane Moore",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fde68a,#f59e0b_65%,#fb7185)]"
+      }
+    ],
+    "agenda": "Plan APAC division rollout and dedicated CSM coverage."
+  },
+  {
+    "id": "mtg-nov3-1",
+    "title": "Executive sponsor sync",
+    "date": "2026-11-03",
+    "startMinutes": 540,
+    "endMinutes": 600,
+    "color": "emerald",
+    "company": "Quantum Innovations",
+    "companyEmblem": "quantum",
+    "videoProvider": "zoom",
+    "meetingLink": "zoom.us/j/5519204712",
+    "attendees": [
+      {
+        "id": "c-quantum-1",
+        "name": "Lily Sinh Katty",
+        "subtitle": "Founder & CEO · Quantum Innovations",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#a7f3d0,#38bdf8_65%,#a78bfa)]"
+      },
+      {
+        "id": "team-jane",
+        "name": "Jane Moore",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fde68a,#f59e0b_65%,#fb7185)]"
+      }
+    ],
+    "agenda": "Preview Q1 product roadmap with advisory accounts."
+  },
+  {
+    "id": "mtg-nov4-1",
+    "title": "Data migration review",
+    "date": "2026-11-04",
+    "startMinutes": 810,
+    "endMinutes": 870,
+    "color": "blue",
+    "company": "Acme Corp",
+    "companyEmblem": "acme",
+    "videoProvider": "google-meet",
+    "meetingLink": "meet.google.com/acm-data-mig",
+    "attendees": [
+      {
+        "id": "c-acme-1",
+        "name": "David Park",
+        "subtitle": "Director of IT · Acme Corp",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#bae6fd,#0284c7_65%,#6366f1)]"
+      },
+      {
+        "id": "team-veronica",
+        "name": "Veronica Han",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fecdd3,#fb7185_65%,#f59e0b)]"
+      }
+    ],
+    "agenda": "Validate historical import batches and field mappings."
+  },
+  {
+    "id": "mtg-nov5-1",
+    "title": "Training session",
+    "date": "2026-11-05",
+    "startMinutes": 660,
+    "endMinutes": 720,
+    "color": "purple",
+    "company": "Pinnacle Software",
+    "companyEmblem": "pinnacle",
+    "videoProvider": "teams",
+    "meetingLink": "teams.microsoft.com/l/meetup-join/pinnacle-trn",
+    "attendees": [
+      {
+        "id": "c-pinnacle-1",
+        "name": "Noah Brooks",
+        "subtitle": "Head of Procurement · Pinnacle Software",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#a7f3d0,#10b981_65%,#0ea5e9)]"
+      },
+      {
+        "id": "team-john",
+        "name": "John Harry",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#bae6fd,#60a5fa_65%,#c4b5fd)]"
+      }
+    ],
+    "agenda": "Team training on reporting and shared meeting notes."
+  },
+  {
+    "id": "mtg-nov6-1",
+    "title": "Renewal negotiation",
+    "date": "2026-11-06",
+    "startMinutes": 840,
+    "endMinutes": 900,
+    "color": "emerald",
+    "company": "Vertex Digital",
+    "companyEmblem": "vertex",
+    "videoProvider": "zoom",
+    "meetingLink": "zoom.us/j/4428193055",
+    "attendees": [
+      {
+        "id": "c-vertex-1",
+        "name": "Sophia Martinez",
+        "subtitle": "Growth Lead · Vertex Digital",
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fecdd3,#f43f5e_65%,#fb923c)]"
+      },
+      {
+        "id": "team-jane",
+        "name": "Jane Moore",
+        "subtitle": "Your team",
+        "isTeam": true,
+        "swatch": "bg-[radial-gradient(circle_at_35%_30%,#fde68a,#f59e0b_65%,#fb7185)]"
+      }
+    ],
+    "agenda": "Review multi-year renewal incentives and SLA updates."
+  }
+]
